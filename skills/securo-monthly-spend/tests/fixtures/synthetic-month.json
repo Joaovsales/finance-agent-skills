@@ -1,0 +1,67 @@
+{
+  "notice": "Entirely fictional. Synthetic MCP-shaped output for the securo-monthly-spend tests; no real person, account, institution or amount.",
+  "workspace": {"name": "Example Workspace", "reporting_currency": "BRL"},
+  "month": "2027-01",
+  "accounts": [
+    {"id": "acc-checking", "display_name": "Example Checking", "type": "checking", "currency": "BRL"},
+    {"id": "acc-card", "display_name": "Example Card", "type": "credit_card", "currency": "BRL",
+     "statement_close_day": 25, "payment_due_day": 5},
+    {"id": "acc-invest", "display_name": "Example Broker", "type": "investment", "currency": "BRL"},
+    {"id": "acc-usd", "display_name": "Example USD wallet", "type": "investment", "currency": "USD"},
+    {"id": "acc-eur", "display_name": "Example EUR wallet", "type": "investment", "currency": "EUR"}
+  ],
+  "transactions": [
+    {"id": "t01", "account_id": "acc-card", "payee": "Example Grocer", "date": "2027-01-08",
+     "amount": "-120.00", "category": "Food", "tx_type": "expense", "status": "posted",
+     "effective_bill_date": "2027-02-05", "bill_id": "bill-2027-02", "is_paid": false},
+    {"id": "t02", "account_id": "acc-checking", "payee": "Example Grocer", "date": "2027-01-10",
+     "amount": "-80.00", "category": "Food", "tx_type": "expense", "status": "posted"},
+    {"id": "t03", "account_id": "acc-checking", "payee": "Example Employer", "date": "2027-01-05",
+     "amount": "+5000.00", "category": "Salary", "tx_type": "income", "status": "posted"},
+    {"id": "t04", "account_id": "acc-checking", "payee": "Example Broker", "date": "2027-01-12",
+     "amount": "-1000.00", "category": null, "tx_type": "transfer", "status": "posted",
+     "transfer_pair_id": "pair-1", "is_paid": true},
+    {"id": "t05", "account_id": "acc-invest", "payee": "Example Broker", "date": "2027-01-12",
+     "amount": "+1000.00", "category": null, "tx_type": "transfer", "status": "posted",
+     "transfer_pair_id": "pair-1", "is_paid": true},
+    {"id": "t06", "account_id": "acc-card", "payee": "Example Store", "date": "2027-01-18",
+     "amount": "+45.00", "category": "Leisure", "tx_type": "credit", "status": "posted",
+     "effective_bill_date": "2027-01-28", "bill_id": "bill-2027-01", "is_paid": true},
+    {"id": "t07", "account_id": "acc-card", "payee": "Example Furniture", "date": "2027-01-20",
+     "amount": "-150.00", "category": "Furniture", "tx_type": "expense", "status": "posted",
+     "effective_bill_date": "2027-01-28", "bill_id": "bill-2027-01", "is_paid": true,
+     "installment": {"position": 2, "total": 6, "series": "sofa-2026"}},
+    {"id": "t08", "account_id": "acc-card", "payee": "Example Furniture", "date": "2026-12-20",
+     "amount": "-150.00", "category": "Furniture", "tx_type": "expense", "status": "posted",
+     "effective_bill_date": "2027-01-28", "bill_id": "bill-2027-01", "is_paid": true,
+     "installment": {"position": 1, "total": 6, "series": "sofa-2026"}},
+    {"id": "t09", "account_id": "acc-card", "payee": "Example Coffee", "date": "2027-01-15",
+     "amount": "-30.00", "category": "Leisure", "tx_type": "expense", "status": "posted",
+     "source": "sync", "effective_bill_date": "2027-01-28", "bill_id": "bill-2027-01", "is_paid": true},
+    {"id": "t10", "account_id": "acc-card", "payee": "Example Coffee", "date": "2027-01-15",
+     "amount": "-30.00", "category": "Leisure", "tx_type": "expense", "status": "posted",
+     "source": "sync", "effective_bill_date": "2027-01-28", "bill_id": "bill-2027-01", "is_paid": true},
+    {"id": "t11", "account_id": "acc-card", "payee": "Example Gym", "date": "2027-01-03",
+     "amount": "-90.00", "category": "Health", "tx_type": "expense", "status": "posted",
+     "is_ignored": true, "effective_bill_date": "2027-01-28", "bill_id": "bill-2027-01", "is_paid": true},
+    {"id": "t12", "account_id": "acc-checking", "payee": "Example Unknown Payee", "date": "2027-01-22",
+     "amount": "-60.00", "category": null, "tx_type": "expense", "status": "posted"},
+    {"id": "t13", "account_id": "acc-usd", "payee": "Example Software Co", "date": "2027-01-09",
+     "amount": "-50.00", "category": "Software", "tx_type": "expense", "status": "posted"},
+    {"id": "t14", "account_id": "acc-eur", "payee": "Example Software Co", "date": "2027-01-11",
+     "amount": "-20.00", "category": "Software", "tx_type": "expense", "status": "posted"},
+    {"id": "t15", "account_id": "acc-checking", "payee": "Example Utility", "date": "2027-01-30",
+     "amount": "-200.00", "category": "Housing", "tx_type": "expense", "status": "pending"}
+  ],
+  "budgets": [
+    {"category": "Food", "amount": "600.00", "source": "example budget", "as_of": "2026-12-28"},
+    {"category": "Housing", "amount": "150.00", "source": "example budget", "as_of": "2026-12-28"},
+    {"category": "Software", "amount": "100.00", "source": "example budget", "as_of": "2026-12-28"}
+  ],
+  "fx": [
+    {"pair": "USD/BRL", "rate": "5.40", "date": "2027-01-31", "source": "instance (central-bank series)"}
+  ],
+  "expected": {
+    "next_month_installments_not_imported": 4
+  }
+}

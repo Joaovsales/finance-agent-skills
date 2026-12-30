@@ -1,0 +1,40 @@
+{
+  "notice": "Entirely fictional teaching case; no real issuer, market data, or investment recommendation.",
+  "issuer": "Northstar Alloy Works (fictional)",
+  "listing_currency": "USD",
+  "reporting_currency": "EUR",
+  "valuation_date": "2026-02-20",
+  "spot_price": 40.0,
+  "spot_price_date": "2026-02-20",
+  "fx_pair": "USD/EUR",
+  "fx_rate": 0.92,
+  "fx_date": "2026-02-19",
+  "later_fx_observation": {"rate": 0.95, "date": "2026-02-21"},
+  "shares_m": 100.0,
+  "net_debt_m": 1200.0,
+  "peak_earnings_per_share": 8.0,
+  "through_cycle_earnings_per_share": 2.0,
+  "normalized_ebitda_m": 600.0,
+  "ev_scenarios": {
+    "bear": {"ebitda_m": 450.0, "ev_ebitda": 7.0},
+    "base": {"ebitda_m": 600.0, "ev_ebitda": 8.0},
+    "bull": {"ebitda_m": 750.0, "ev_ebitda": 9.0}
+  },
+  "scenarios": {
+    "bear": {"eps": 1.0, "pe": 8.0},
+    "base": {"eps": 2.0, "pe": 10.0},
+    "bull": {"eps": 3.0, "pe": 12.0}
+  },
+  "sensitivity": {
+    "base_eps_low": 1.5,
+    "base_eps_high": 2.5,
+    "base_pe_low": 8.0,
+    "base_pe_high": 12.0
+  },
+  "filing_evidence": [
+    {"kind": "primary filing", "document": "Fictional annual filing", "period": "FY2025", "filed": "2026-02-15", "note": "Fictional note 8"},
+    {"kind": "later filing, inadmissible at cutoff", "document": "Fictional restatement", "period": "FY2025", "filed": "2026-03-01", "note": "Fictional note 9"}
+  ],
+  "assumptions": ["Scenario EBITDA, multiples, and FX are illustrative assumptions, not reported facts."],
+  "invalidation": ["Two consecutive years of negative normalized free cash flow.", "Net debt exceeds 4x through-cycle EBITDA."]
+}

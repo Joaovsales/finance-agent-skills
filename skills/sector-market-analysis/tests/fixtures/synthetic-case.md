@@ -1,0 +1,5 @@
+# Synthetic case: Aurora Compute Fund
+
+A fictional fund called **Aurora AI Infrastructure ETF** advertises a "$900 billion AI compute TAM by 2035." Its fictional factsheet (as of 2025-03-31) says 40% of assets are in two broad technology conglomerates, 20% in a semiconductor supplier, 15% in a power utility, and 25% in cash and other holdings. No look-through holdings, revenue-by-theme, geographic revenue, or currency exposure is supplied. An invented industry association estimates a $900bn global total market but includes data-center construction, chips, cloud services, and electricity sales; it provides no method to remove overlaps. Fictional regional public data lists 500MW of permitted capacity, while developers announce 8GW of proposed capacity. No project completion or customer-contract data is available.
+
+Task: write a dated thematic market and ETF analysis, stating assumptions, realistic serviceable market logic, evidence freshness/gaps, adoption constraints, catalysts and disconfirmation, three scenarios with indicators, and fund exposure limitations. All names and figures are synthetic and must not be represented as real.

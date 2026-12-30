@@ -1,0 +1,22 @@
+{
+  "notice": "Entirely fictional teaching case; no real issuer, market data, or investment recommendation.",
+  "issuer": "Juniper Cloud Systems (fictional)",
+  "currency": "USD",
+  "valuation_date": "2026-02-20",
+  "spot_price": 15.0,
+  "spot_price_date": "2026-02-20",
+  "fx_pair": "USD/USD",
+  "fx_rate": 1.0,
+  "fx_date": "2026-02-20",
+  "shares_m": 100.0,
+  "net_debt_m": 200.0,
+  "revenue_m": 500.0,
+  "gross_profit_m": 250.0,
+  "net_income_m": -200.0,
+  "diluted_shares_m": 120.0,
+  "scenario_revenue_m": {"bear": 400.0, "base": 650.0, "bull": 900.0},
+  "ev_revenue_multiples": {"bear": 1.5, "base": 2.5, "bull": 3.5},
+  "runway_years": 3.0,
+  "profitability_assumption": "Gross margin remains above 45% and operating expenses grow slower than revenue; illustrative, unverified assumption.",
+  "invalidation": ["Cash runway falls below 12 months without committed financing.", "Gross margin remains below 40% for four consecutive quarters."]
+}
