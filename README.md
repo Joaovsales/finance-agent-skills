@@ -1,5 +1,7 @@
 # Investment Agent Skills
 
+**Em português:** [Guia passo a passo para conectar seu primeiro agente financeiro](docs/guia-passo-a-passo.md).
+
 Agent configuration and skills for AI agents that work with personal finances: public,
 generic, and read-only by default. Two things live here.
 
